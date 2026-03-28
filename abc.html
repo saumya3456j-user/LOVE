@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            background: #ff4d6d;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e63950;
+        }
+
+        /* ❤️ Hearts */
+        .heart {
+            position: absolute;
+            font-size: 150px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .top-right {
+            top: 20px;
+            right: 20px;
+        }
+
+        .bottom-left {
+            bottom: 20px;
+            left: 20px;
+        }
+
+        /* ✨ Custom Text */
+        .corner-text {
+            position: absolute;
+            font-size: 18px;
+            font-weight: bold;
+            color: black;
+        }
+
+        .top-left-text {
+            top: 20px;
+            left: 20px;
+        }
+
+        .bottom-right-text {
+            bottom: 20px;
+            right: 20px;
+        }
+
+        /* Floating animation */
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ❤️ Hearts -->
+    <div class="heart top-right">❤️</div>
+    <div class="heart bottom-left">❤️</div>
+
+    <!-- ✨ Your Text (EDIT HERE) -->
+    <div class="corner-text top-left-text">MERI PYARI SI RASMALAI KE 
+        LIYE MERI TARAF SE EK CHOTA SA SURPRISE : </div>
+    <div class="corner-text bottom-right-text">AB AAP WAHA JAKE BAITHE HO TO ME AEROPLANES AUR YE JHOOTHA WALA CHAND KISKE SATH DEKHUUUUU</div>
+
+    <div class="container">
+        <h1>KHAMMA GHANI RANI SA 😊</h1>
+        <p>Humari chotisi pyari si duniya me jane ke liye</p>
+
+        <button onclick="goToWebsite()">YAHA DABAYE</button>
+    </div>
+
+    <script>
+        function goToWebsite() {
+            window.location.href = "http://127.0.0.1:3000/index.html"; // 🔁 replace this
+        }
+    </script>
+
+</body>
+
+</html>
